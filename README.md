@@ -16,7 +16,7 @@ Token173 聚合中转平台（https://token173.net）把 OpenAI、Anthropic、Go
 
 | 系列 | 模型 ID | 说明 |
 |---|---|---|
-| Claude | `claude-opus-5-5`、`claude-sonnet-5-5`、`claude-haiku-5-5` | 长文推理、代码重构主力 |
+| Claude | `claude-opus-5-6`、`claude-sonnet-5-6`、`claude-opus-5-5`、`claude-sonnet-5-5`、`claude-haiku-5-5` | 长文推理、代码重构主力，5.6 为 12 月 21 日新发布 |
 | Claude | `claude-fable-5-2`、`claude-fable-5-1`、`claude-fable-5`、`claude-opus-4-8` | 前沿任务线，5.2 最强，往下一档更便宜 |
 | OpenAI | `gpt-6.3-astra`、`gpt-6.2-astra`、`gpt-6.2-sol`、`gpt-6-astra`、`gpt-6.1-sol`、`gpt-6.1-terra`、`gpt-6-sol` | 当前主推，复杂推理+场景规划 |
 | OpenAI | `gpt-5.6-sol`、`gpt-5.6-terra`、`gpt-5.5`、`gpt-5.4` | 老项目不换模型也能继续跑 |
@@ -102,6 +102,7 @@ export ANTHROPIC_API_KEY="sk-你的令牌"
 ## 相关仓库
 
 - Claude 专题：[claude-api](https://github.com/Token173/claude-api)
+- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-5.6)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
 - Gemini 专题：[gemini-api](https://github.com/Token173/gemini-api)
 - Grok / 综合对比：[2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
