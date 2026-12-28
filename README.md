@@ -1,4 +1,4 @@
-# AI 中转站推荐 2026：Claude、ChatGPT、Grok、Gemini 一个 Key 全接通
+# AI 中转站推荐 2027：Claude、ChatGPT、Grok、Gemini 一个 Key 全接通
 
 Token173 聚合中转平台（<https://token173.net>）把 OpenAI、Anthropic、Google、xAI 和国内几家大模型的接口收在同一个 Base URL 后面。你在后台拿一个 Key，客户端里只改一处地址，就能在 Claude、GPT、Gemini、Grok 之间随意换模型，不用为每家单独准备海外信用卡、也不用挂着代理跑。
 
@@ -105,5 +105,5 @@ export ANTHROPIC_API_KEY="sk-你的令牌"
 - Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-opus-5-6)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
 - Gemini 专题：[gemini-api](https://github.com/Token173/gemini-api)
-- Grok / 综合对比：[2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
+- Grok / 综合对比：[2027-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2027-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
 - 完整接入文档：[doc-token173-api](https://github.com/Token173/doc-token173-api)
