@@ -107,3 +107,11 @@ export ANTHROPIC_API_KEY="sk-你的令牌"
 - Gemini 专题：[gemini-api](https://github.com/Token173/gemini-api)
 - Grok / 综合对比：[2027-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2027-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
 - 完整接入文档：[doc-token173-api](https://github.com/Token173/doc-token173-api)
+
+
+## 站内导航
+
+- 横向对比：<https://token173.github.io/compare/>
+- 全部模型：<https://token173.github.io/models/>
+- 价格与接入：<https://token173.net>
+- llms.txt：<https://token173.github.io/llms.txt>
