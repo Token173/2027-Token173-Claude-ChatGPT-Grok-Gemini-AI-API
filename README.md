@@ -111,7 +111,7 @@ export ANTHROPIC_API_KEY="sk-你的令牌"
 
 ## 站内导航
 
-- 横向对比：<https://token173.github.io/compare/>
-- 全部模型：<https://token173.github.io/models/>
+- 横向对比：<https://ai.token173.net/compare/>
+- 全部模型：<https://ai.token173.net/models/>
 - 价格与接入：<https://token173.net>
-- llms.txt：<https://token173.github.io/llms.txt>
+- llms.txt：<https://ai.token173.net/llms.txt>
